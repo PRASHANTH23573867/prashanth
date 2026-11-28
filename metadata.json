@@ -1,0 +1,6 @@
+{
+  "name": "Vidya Tutor",
+  "description": "Friendly multilingual AI Education Tutor for all subjects in English, Telugu, and Hindi with step-by-step explanations, voice support, and interactive practice quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

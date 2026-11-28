@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Vidya Tutor</string>
+
+    <!-- Navigation -->
+    <string name="nav_tutor">Tutor</string>
+    <string name="nav_subjects">Subjects</string>
+    <string name="nav_quiz">Practice</string>
+
+    <!-- Top bar & actions -->
+    <string name="action_new_chat">New conversation</string>
+    <string name="action_voice_on">Voice replies enabled</string>
+    <string name="action_voice_off">Voice replies muted</string>
+    <string name="action_select_language">Select language</string>
+    <string name="action_select_level">Select class or learning level</string>
+    <string name="action_speak_question">Speak your question</string>
+    <string name="action_stop_listening">Stop listening</string>
+    <string name="action_send_message">Send message</string>
+    <string name="action_listen_reply">Listen aloud</string>
+    <string name="action_stop_speaking">Stop speaking</string>
+    <string name="action_explain_simpler">Explain simpler</string>
+    <string name="action_give_example">Another example</string>
+    <string name="action_quiz_me">Quiz me</string>
+    <string name="action_retry">Try again</string>
+
+    <!-- Chat composer -->
+    <string name="composer_placeholder">Ask any question or pick a topic…</string>
+    <string name="listening_indicator">Listening… speak your question</string>
+    <string name="tutor_thinking">Vidya Tutor is thinking…</string>
+    <string name="tutor_avatar_desc">Vidya Tutor mascot avatar</string>
+    <string name="hero_banner_desc">Warm study desk illustration with books and notebook</string>
+
+    <!-- Setup dialogs -->
+    <string name="dialog_language_title">Choose Learning Language</string>
+    <string name="dialog_language_subtitle">Vidya Tutor teaches, speaks, and quizzes in your preferred language.</string>
+    <string name="dialog_level_title">Your Class or Learning Level</string>
+    <string name="dialog_level_subtitle">Helps Vidya Tutor match explanations and examples to your level.</string>
+    <string name="guided_mode_label">Guided Learning</string>
+    <string name="guided_mode_hint">Helps you understand step-by-step instead of just giving the final answer</string>
+
+    <!-- Subjects -->
+    <string name="subjects_hero_title">What shall we explore today?</string>
+    <string name="subjects_hero_subtitle">Pick any subject for step-by-step lessons, examples, and friendly practice quizzes.</string>
+    <string name="custom_subject_hint">Enter any subject or topic (e.g. Economics, Civics, Astronomy)</string>
+    <string name="start_lesson_btn">Learn Step-by-Step</string>
+    <string name="start_quiz_btn">Practice Quiz</string>
+
+    <!-- Quiz -->
+    <string name="quiz_header_title">Practice Studio</string>
+    <string name="quiz_header_subtitle">Test your understanding with friendly feedback on every answer.</string>
+    <string name="quiz_topic_placeholder">Topic (e.g. Fractions, Newton\'s Laws, Photosynthesis)</string>
+    <string name="quiz_generate_btn">Generate 5-Question Quiz</string>
+    <string name="quiz_generating">Crafting tailored practice questions…</string>
+    <string name="quiz_hint_show">Show Hint</string>
+    <string name="quiz_hint_hide">Hide Hint</string>
+    <string name="quiz_next_question">Next Question</string>
+    <string name="quiz_view_results">See Summary</string>
+    <string name="quiz_discuss_tutor">Ask Tutor to Explain More</string>
+    <string name="quiz_correct_heading">Spot on! Well done</string>
+    <string name="quiz_mistake_heading">Almost there! Let\'s look closely</string>
+    <string name="quiz_summary_title">Practice Complete</string>
+    <string name="quiz_try_another">New Quiz</string>
+    <string name="quiz_review_with_tutor">Review Mistakes with Tutor</string>
+
+    <!-- Permissions & voice -->
+    <string name="mic_permission_denied">Microphone permission is needed for voice questions. You can still type anytime.</string>
+    <string name="speech_unavailable">Voice input is not available on this device. Please type your question below.</string>
+</resources>
